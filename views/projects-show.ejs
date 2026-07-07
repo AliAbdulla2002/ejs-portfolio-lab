@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= projectItem.title %> Details</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <%- include('./partials/nav') %>
+
+    <div class="details">
+        <div class="box">
+            <h1><%= projectItem.title %></h1>
+            
+            <img src="<%= projectItem.image %>" alt="<%= projectItem.title %>" class="photo">
+            
+            <p class="status"><strong>Status:</strong> <%= projectItem.status %></p>
+            <p class="desc"><strong>Description:</strong> <%= projectItem.description %></p>
+            
+
+            <h3>Technologies Used:</h3>
+            <ul>
+                <% projectItem.technologies.forEach(function(tech) { %>
+                    <li><%= tech %></li>
+                <% }) %>
+            </ul>
+
+            <h3>Features:</h3>
+            <ul>
+                <% projectItem.features.forEach(function(feature) { %>
+                    <li><%= feature %></li>
+                <% }) %>
+            </ul>
+
+
+            <h3>Reflection:</h3>
+            <p class="notes"><%= projectItem.reflection %></p>
+            
+            <div class="links">
+                <a href="/projects" class="btn">Back</a>
+                <a href="<%= projectItem.githubLink %>" target="_blank" class="play">Play the Game</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

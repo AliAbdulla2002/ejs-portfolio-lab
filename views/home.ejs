@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= name %></title>
+    
+    <link rel="stylesheet" href="/css/style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <%- include('./partials/nav') %>
+
+    <div class="Home">
+        <img src="/images/ALI.jpg" alt="Ali Profile Picture">
+        <h1>Welcome! I'm <%= name %></h1>
+        <p>I am a junior developer. Explore my portfolio to see my skills and the projects I've built.</p>
+        
+        <br />
+
+        <div class="contact">
+            <h2>Let's Contact</h2>
+            <br />
+            <div class="links">
+                <a href="mailto:<%= contact.email %>" class="btn">
+                    <i class="fa-solid fa-envelope"></i> Email
+                </a>
+                
+                <a href="<%= contact.github %>" target="_blank" class="btn">
+                    <i class="fa-brands fa-github"></i> GitHub
+                </a>
+                
+                <a href="<%= contact.linkedin %>" target="_blank" class="btn">
+                    <i class="fa-brands fa-linkedin"></i> LinkedIn
+                </a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Skills</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <%- include('./partials/nav') %>
+    
+    <div class="skills">
+        <h1>My Skills</h1>
+
+        <div class="list">
+            <% skills.forEach(function(skill) { %>
+                <div class="box">
+                    <h3><%= skill.name %></h3>
+                    <p><strong>Category:</strong> <%= skill.category %></p>
+                    <p><strong>Level:</strong> <%= skill.level %></p>
+                    <p><%= skill.description %></p>
+                </div>
+            <% }) %>
+        </div>
+    </div>
+
+</body>
+</html>
